@@ -1,0 +1,115 @@
+{
+  "session": {
+    "session": "2026-12-07-locker-api-review",
+    "date": "2026-12-07",
+    "spec_version": "1.0",
+    "principal": "example",
+    "mode": "feedback",
+    "form": "solo",
+    "panel": null,
+    "domain_expert": "security-engineer",
+    "personas": [
+      {
+        "id": "security-engineer",
+        "file": "personas/security-engineer.md",
+        "base": null,
+        "version": "0.3",
+        "archetypes": {
+          "primary": "operator",
+          "modifiers": [
+            "finisher"
+          ]
+        },
+        "session_archetypes": [],
+        "prefix": "SE",
+        "model": "opus"
+      }
+    ],
+    "rigour": "checked",
+    "claim_scope": "load-bearing",
+    "claim_budget": 10,
+    "parts": 1,
+    "word_cap": 400,
+    "models": {
+      "personas": [
+        "opus"
+      ],
+      "checker": "sonnet"
+    },
+    "answer_type": "risk-rating",
+    "answer_values": [
+      "HIGH",
+      "MEDIUM",
+      "LOW",
+      "UNKNOWN"
+    ],
+    "fact_steward": false,
+    "independence_met": true,
+    "protocol_versions": {
+      "00": "0.2",
+      "01": "0.7",
+      "02": "0.5",
+      "03": "0.6",
+      "04": "0.4",
+      "05": "0.3",
+      "06": "0.1",
+      "07": "0.1"
+    },
+    "edit": false,
+    "auto_skeptic": true,
+    "auto_attached": [],
+    "inputs": [
+      "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+    ],
+    "packs_applied": [],
+    "approved_sources": [
+      "grounding/frameworks/cis-benchmarks-controls.md",
+      "grounding/frameworks/owasp-asvs.md",
+      "grounding/frameworks/mitre-attack.md",
+      "grounding/frameworks/nist-csf.md",
+      "principals/example/panels.md",
+      "principals/example/profile.md",
+      "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+    ]
+  },
+  "question": "Is the locker pickup API design safe to build as written?",
+  "initial_positions": [
+    {
+      "persona": "security-engineer",
+      "position": "HIGH",
+      "confidence": "medium"
+    }
+  ],
+  "agreement": "n/a (solo)",
+  "disagreement": "n/a (solo)",
+  "evidence": {
+    "SUPPORTED_FACT": 8,
+    "OPINION": 1,
+    "CONTRADICTED": 0,
+    "NOT_ENOUGH_EVIDENCE": 1,
+    "MISLABELLED": 0,
+    "contradicted": [],
+    "unverified": [
+      "SE-C5"
+    ]
+  },
+  "recommendation": "Risk rating HIGH. Before building: keypad lockout after three wrong codes, stop returning the pickup code from the status endpoint and scope partner keys, redact codes from logs.",
+  "minority_report": "Lockouts can strand real customers; a support override is needed and must itself be controlled.",
+  "escalations": [
+    "Can signed locker requests be replayed?",
+    "Do partners need the pickup code after creation?"
+  ],
+  "what_would_change_the_answer": [
+    "A per-request nonce on locker calls and an existing firmware lockout would lower the first finding to medium."
+  ],
+  "confidence": {
+    "level": "medium",
+    "reason": "Short design note; firmware behaviour not described.",
+    "why_might_be_wrong": "The locker may already rate-limit at the hardware level."
+  },
+  "cost": {
+    "steps": 2,
+    "tokens": 0,
+    "minutes": 0.0
+  }
+}

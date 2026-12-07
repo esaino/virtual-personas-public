@@ -1,0 +1,74 @@
+[
+ {
+  "id": "SE-C1",
+  "text": "Locker requests are signed per locker.",
+  "label": "SOURCED",
+  "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md",
+  "quote": "Locker requests are signed with a per-locker secret stored on the locker controller."
+ },
+ {
+  "id": "SE-C2",
+  "text": "A stolen locker secret affects one locker, not the fleet.",
+  "label": "INFERRED",
+  "rests_on": [
+   "SE-C1"
+  ]
+ },
+ {
+  "id": "SE-C3",
+  "text": "Pickup codes are six digits.",
+  "label": "SOURCED",
+  "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md",
+  "quote": "Pickup codes are six digits and valid for 72 hours."
+ },
+ {
+  "id": "SE-C4",
+  "text": "Wrong code attempts are unlimited.",
+  "label": "SOURCED",
+  "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md",
+  "quote": "There is no limit on wrong code attempts"
+ },
+ {
+  "id": "SE-C5",
+  "text": "With no lockout, all one million codes can be tried.",
+  "label": "INFERRED",
+  "rests_on": [
+   "SE-C3",
+   "SE-C4"
+  ]
+ },
+ {
+  "id": "SE-C6",
+  "text": "The status endpoint returns the pickup code to partners.",
+  "label": "SOURCED",
+  "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md",
+  "quote": "returns parcel status, the locker address and the pickup code"
+ },
+ {
+  "id": "SE-C7",
+  "text": "A partner key or partner app bug could expose codes for other parcels.",
+  "label": "INFERRED",
+  "rests_on": [
+   "SE-C6"
+  ]
+ },
+ {
+  "id": "SE-C8",
+  "text": "Partner API keys never expire.",
+  "label": "SOURCED",
+  "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md",
+  "quote": "Partner API keys never expire"
+ },
+ {
+  "id": "SE-C9",
+  "text": "Logs keep full request bodies for 90 days.",
+  "label": "SOURCED",
+  "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md",
+  "quote": "Logs keep the full request body for 90 days"
+ },
+ {
+  "id": "SE-C10",
+  "text": "Support becomes the easiest way in if it can read codes or rotate keys on request.",
+  "label": "OPINION"
+ }
+]

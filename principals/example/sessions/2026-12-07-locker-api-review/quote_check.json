@@ -1,0 +1,52 @@
+[
+  {
+    "id": "SE-C1",
+    "check": "QUOTE_FOUND",
+    "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+  },
+  {
+    "id": "SE-C2",
+    "check": "n/a",
+    "label": "INFERRED"
+  },
+  {
+    "id": "SE-C3",
+    "check": "QUOTE_FOUND",
+    "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+  },
+  {
+    "id": "SE-C4",
+    "check": "QUOTE_FOUND",
+    "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+  },
+  {
+    "id": "SE-C5",
+    "check": "n/a",
+    "label": "INFERRED"
+  },
+  {
+    "id": "SE-C6",
+    "check": "QUOTE_FOUND",
+    "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+  },
+  {
+    "id": "SE-C7",
+    "check": "n/a",
+    "label": "INFERRED"
+  },
+  {
+    "id": "SE-C8",
+    "check": "QUOTE_FOUND",
+    "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+  },
+  {
+    "id": "SE-C9",
+    "check": "QUOTE_FOUND",
+    "source": "principals/example/sessions/2026-12-07-locker-api-review/input.md"
+  },
+  {
+    "id": "SE-C10",
+    "check": "n/a",
+    "label": "OPINION"
+  }
+]

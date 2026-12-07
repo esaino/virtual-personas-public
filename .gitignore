@@ -1,0 +1,6 @@
+# Principals hold private data (profiles, CVs, sessions, logs). Only the invented
+# example principal is tracked; add your own under principals/<name>/ and keep it local.
+principals/*
+!principals/example/
+.DS_Store
+__pycache__/

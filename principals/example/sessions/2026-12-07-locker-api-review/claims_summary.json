@@ -1,0 +1,17 @@
+{
+  "claims_file": "claims.json",
+  "claims": 10,
+  "label_counts": {
+    "SOURCED": 6,
+    "INFERRED": 3,
+    "OPINION": 1
+  },
+  "tags_without_entry": [],
+  "entries_never_used": [],
+  "inline_labels_without_id": 0,
+  "claims_per_persona": {
+    "SE": 10
+  },
+  "over_claim_budget": {},
+  "anonymised_references": 0
+}

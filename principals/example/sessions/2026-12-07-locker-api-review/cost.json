@@ -1,0 +1,14 @@
+[
+ {
+  "step": "persona:security-engineer",
+  "model": "opus",
+  "tokens": 0,
+  "duration_ms": 0
+ },
+ {
+  "step": "checker",
+  "model": "sonnet",
+  "tokens": 0,
+  "duration_ms": 0
+ }
+]
